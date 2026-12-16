@@ -8,8 +8,8 @@ I decided to post it here because, for many beginners, finding a simple and func
 ## Installation
 This script is **standalone and drag-and-drop**:
 
-1. Drop the `KKG_RPC` folder into your `resources` directory.
+1. Drop the folder into your `resources` directory.
 2. Create an application on the [Discord Developer Portal](https://discord.com/developers/applications) and copy its **Application ID** into `appId` in `client.lua`.
 3. Upload your server logo under **Rich Presence → Art Assets** in the Developer Portal and enter its asset name into `bigPic` in `client.lua`.
 4. Replace `https://discord.gg/YOURCODE` with your own Discord invite link.
-5. Add `ensure KKG_RPC` to your `server.cfg`.
+5. Ensure the script to your `server.cfg`.
