@@ -1,5 +1,6 @@
 # Simple-Fivem-Discord-Rich-Presence
 The simplest and best-performing script for Discord Rich Presence for FiveM!
+I decided to post it here because, for many beginners, finding a simple and functional RPC can seem difficult...
 
 ## Dependencies
 - None (Standalone)
